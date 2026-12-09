@@ -1,0 +1,21 @@
+version: 3
+
+telemetry:
+  scope: "off"
+
+project:
+  id: ami-devx-code-pipeline-code-pipeline-deployment-list
+  name: AMI-DevX-Code-Pipeline-Code-Pipeline-Deployment-List
+  team: AMI-DevX-Code-Pipeline-Team
+  url: https://github.com/bmc-compuware/code-pipeline-deployment-list
+  releaseGroup:
+    name: AMI-DevX-Code-Pipeline
+    release: "1.1.0"
+
+vendoredDependencies:
+  licenseScanPathFilters:
+    exclude:
+      - "**/test/**"
+      - "**/node_modules/**"
+      - "**/dist/**"
+      - "**/out/**"
